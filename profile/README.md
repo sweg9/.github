@@ -22,11 +22,7 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 ## 📹 Video
 
-**Demo video: [youtu.be/e911bv3dwqI](https://youtu.be/e911bv3dwqI)**
-
 <a href="https://youtu.be/e911bv3dwqI"><img src="hero.png?v=3" width="100%" alt="Watch the NOVA demo video on YouTube. NOVA title slide: LG Electronics x Hanyang University, with the Dashboard Devices screen on a phone showing the closed coming-home situation: the air conditioner turned on over Wi-Fi and the ceiling light pressed on by the robot."></a>
-
-The [web demo](https://sweg9.github.io/sim-demo/) runs the 20-second process (mapping, Wi-Fi failure, Safety Guard, physical press, camera check) in a browser, with no install. Its [source](https://github.com/sweg9/sim-demo/tree/main/web) also runs offline from a local copy.
 
 ---
 

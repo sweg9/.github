@@ -2,7 +2,7 @@
 
 > 26-2 Hanyang University Software Engineering Project
 
-<img src="hero.png?v=2" width="100%" alt="NOVA: a phone app that says the home is ready, with quick control of the main light and the robot task light, beside a light switch card and the tracked robot arm.">
+<img src="hero.png?v=3" width="100%" alt="NOVA title slide: LG Electronics x Hanyang University, with the Dashboard Devices screen on a phone showing the closed coming-home situation: the air conditioner turned on over Wi-Fi and the ceiling light pressed on by the robot.">
 
 ---
 
@@ -36,11 +36,13 @@ Until then, the [web demo](https://sweg9.github.io/sim-demo/) runs the 20-second
 
 [NOVA | Development Wiki](https://sweg9.github.io/docs/)
 
-[NOVA | SE Paper - PDF](https://sweg9.github.io/docs/papers/proposal.pdf)
+[NOVA | SE Paper - PDF](https://sweg9.github.io/docs/papers/final_paper.pdf)
 
-[NOVA | SE Paper - LaTeX](https://github.com/sweg9/docs/blob/main/public/papers/proposal.tex)
+[NOVA | SE Paper - LaTeX](https://github.com/sweg9/docs/blob/main/public/papers/final_paper.tex)
 
-NOVA | Presentation Slides - *coming soon*
+[NOVA | Presentation Slides (KOR)](https://sweg9.github.io/docs/slides/NOVA_presentation_KOR.pdf)
+
+[NOVA | Presentation Slides (ENG)](https://sweg9.github.io/docs/slides/NOVA_presentation_ENG.pdf)
 
 ---
 

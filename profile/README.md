@@ -38,8 +38,6 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 [NOVA | Presentation Slides (KOR)](https://sweg9.github.io/docs/slides/NOVA_presentation_KOR.pdf)
 
-[NOVA | Presentation Slides (ENG)](https://sweg9.github.io/docs/slides/NOVA_presentation_ENG.pdf)
-
 ---
 
 ## 👨🏻‍💻 Team Members

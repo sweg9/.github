@@ -28,7 +28,7 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 ## 📚 Documentation
 
-[NOVA | Tech Blog](https://bit.ly/4Ckil0Z)
+[NOVA | Tech Blog](https://bit.ly/4B9N9jB)
 
 [NOVA | Development Wiki](https://sweg9.github.io/docs/)
 

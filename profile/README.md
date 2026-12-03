@@ -32,11 +32,11 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 [NOVA | Development Wiki](https://sweg9.github.io/docs/)
 
-[NOVA | SE Paper - PDF](https://sweg9.github.io/docs/papers/final_paper.pdf)
+[NOVA | SE Paper - PDF](https://sweg9.github.io/docs/papers/NOVA_documentation.pdf)
 
-[NOVA | SE Paper - LaTeX](https://github.com/sweg9/docs/blob/main/final_paper.tex)
+[NOVA | SE Paper - LaTeX](https://github.com/sweg9/docs/blob/main/NOVA_documentation.tex)
 
-[NOVA | Presentation Slides](https://sweg9.github.io/docs/slides/NOVA_presentation_KOR.pdf)
+[NOVA | Presentation Slides](https://sweg9.github.io/docs/slides/NOVA_presentation.pdf)
 
 ---
 

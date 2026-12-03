@@ -16,7 +16,7 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 ## ⚙️ System Architecture
 
-![NOVA System Architecture](./architecture.png?v=11)
+![NOVA System Architecture](./architecture.png?v=12)
 
 ---
 

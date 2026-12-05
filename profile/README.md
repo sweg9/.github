@@ -30,6 +30,8 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 [NOVA | Tech Blog](https://bit.ly/4B9N9jB)
 
+[NOVA | Source Code](https://github.com/sweg9/NOVA)
+
 [NOVA | Development Wiki](https://sweg9.github.io/docs/)
 
 [NOVA | SE Paper - PDF](https://sweg9.github.io/docs/papers/NOVA_documentation.pdf)

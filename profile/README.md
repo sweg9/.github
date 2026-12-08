@@ -22,7 +22,7 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 ## 📹 Video
 
-<a href="https://www.youtube.com/watch?v=PupATN_QnxI"><img src="hero.png?v=3" width="100%" alt="Watch the NOVA demo video on YouTube. NOVA title slide: LG Electronics x Hanyang University, with the Dashboard Devices screen on a phone showing the closed coming-home situation: the air conditioner turned on over Wi-Fi and the ceiling light pressed on by the robot."></a>
+<a href="https://www.youtube.com/watch?v=PupATN_QnxI"><img src="hero.png?v=4" width="100%" alt="Watch the NOVA demo video on YouTube. NOVA title slide: LG Electronics x Hanyang University, NOVA: Non-connected Object Vision and Actuation for Proactive Smart Homes, by Geonhak Lee, Jemin An, Jiwon Han and Hyunseo Choi."></a>
 
 ---
 

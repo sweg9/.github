@@ -22,7 +22,7 @@ Every action is checked rather than assumed, high-risk devices always ask first,
 
 ## 📹 Video
 
-<a href="https://www.youtube.com/watch?v=PupATN_QnxI"><img src="hero.png?v=4" width="100%" alt="Watch the NOVA demo video on YouTube. NOVA title slide: LG Electronics x Hanyang University, NOVA: Non-connected Object Vision and Actuation for Proactive Smart Homes, by Geonhak Lee, Jemin An, Jiwon Han and Hyunseo Choi."></a>
+<a href="https://www.youtube.com/watch?v=BMTXsJrwTGw"><img src="hero.png?v=4" width="100%" alt="Watch the NOVA demo video on YouTube. NOVA title slide: LG Electronics x Hanyang University, NOVA: Non-connected Object Vision and Actuation for Proactive Smart Homes, by Geonhak Lee, Jemin An, Jiwon Han and Hyunseo Choi."></a>
 
 ---
 
